@@ -25,6 +25,11 @@ int main()
     //Dereference operator => which prints the value at address
     cout << *(&a) << endl;
     cout << *(ptr) << endl;
+    
+
+    cout << "-----------------------------------------" << endl;
+    cout << *(parentPointer) << endl;
+    cout << (ptr) << endl;
 
     return 0;
 
