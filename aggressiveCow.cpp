@@ -45,5 +45,5 @@ int main() {
     int N = 5, C = 3;
 
     cout << getDistance(arr, N, C) <<  endl;
-
+    return 0;
 }
